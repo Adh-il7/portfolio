@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO Meta Tags -->
+  <title>Muhammed Adhil | CS Student & AI/ML Enthusiast</title>
+  <meta name="description" content="Portfolio of Muhammed Adhil – Computer Science Engineering Student, AI & Machine Learning Enthusiast, and Aspiring Software Developer from Kerala, India." />
+  <meta name="keywords" content="Muhammed Adhil, Computer Science, AI, Machine Learning, Software Developer, SCMS, Kerala, Portfolio, Python, Federated Learning" />
+  <meta name="author" content="Muhammed Adhil" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Muhammed Adhil | CS Student & AI/ML Enthusiast" />
+  <meta property="og:description" content="Personal portfolio of Muhammed Adhil – B.Tech CSE student passionate about AI, Machine Learning, and Software Development." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta property="og:url" content="#" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Muhammed Adhil | CS Student & AI/ML Enthusiast" />
+  <meta name="twitter:description" content="Personal portfolio of Muhammed Adhil – B.Tech CSE student passionate about AI, Machine Learning, and Software Development." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       LOADING SCREEN
+  ============================================================ -->
+  <div id="loading-screen" role="status" aria-label="Loading portfolio">
+    <div class="loader-content">
+      <div class="loader-logo">MA</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <p class="loader-text">Initializing Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CURSOR GLOW
+  ============================================================ -->
+  <div id="cursor-glow" aria-hidden="true"></div>
+  <div id="cursor-dot" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       SCROLL PROGRESS INDICATOR
+  ============================================================ -->
+  <div id="scroll-progress" aria-hidden="true" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#hero" aria-label="Muhammed Adhil - Home">
+        <span class="brand-logo">MA</span>
+        <span class="brand-name">Muhammed Adhil</span>
+      </a>
+
+      <div class="d-flex align-items-center gap-3 ms-auto">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark/light mode" title="Toggle theme">
+          <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+        </button>
+
+        <!-- Mobile Toggler -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="hamburger-icon">
+            <span></span><span></span><span></span>
+          </span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-1">
+          <li class="nav-item"><a class="nav-link" href="#hero" aria-label="Hero section">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about" aria-label="About section">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education" aria-label="Education section">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" aria-label="Skills section">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects" aria-label="Projects section">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience" aria-label="Experience section">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" aria-label="Contact section">Contact</a></li>
+          <li class="nav-item ms-2">
+            <a href="#contact" class="btn btn-primary nav-hire-btn ripple-btn" aria-label="Hire Muhammed Adhil">Hire Me</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section id="hero" class="hero-section" aria-label="Hero - Introduction">
+    <!-- Particle background canvas -->
+    <div id="tsparticles" aria-hidden="true"></div>
+
+    <!-- Floating Tech Icons -->
+    <div class="floating-icons" aria-hidden="true">
+      <div class="floating-icon fi-1"><i class="fab fa-python"></i></div>
+      <div class="floating-icon fi-2"><i class="fab fa-java"></i></div>
+      <div class="floating-icon fi-3"><i class="fab fa-github"></i></div>
+      <div class="floating-icon fi-4"><i class="fas fa-brain"></i></div>
+      <div class="floating-icon fi-5"><i class="fab fa-html5"></i></div>
+      <div class="floating-icon fi-6"><i class="fab fa-css3-alt"></i></div>
+      <div class="floating-icon fi-7"><i class="fab fa-js-square"></i></div>
+      <div class="floating-icon fi-8"><i class="fas fa-robot"></i></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="row align-items-center min-vh-100 py-5">
+
+        <!-- Hero Text -->
+        <div class="col-lg-7 hero-text-col" data-aos="fade-right" data-aos-duration="900">
+          <div class="hero-greeting">
+            <span class="greeting-badge"><i class="bi bi-stars me-2"></i>Welcome to my Portfolio</span>
+          </div>
+          <h1 class="hero-title">
+            Hello, I'm <br />
+            <span class="gradient-text">Muhammed Adhil</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I'm a <span id="typed-text" class="typed-highlight"></span>
+          </h2>
+          <p class="hero-description">
+            Passionate about crafting intelligent solutions at the intersection of 
+            <strong>AI, Machine Learning</strong>, and modern software development. 
+            Currently pursuing B.Tech in CSE at SCMS School of Engineering & Technology.
+          </p>
+
+          <div class="hero-actions d-flex flex-wrap gap-3 mt-4">
+            <a href="assets/resume.pdf" download class="btn btn-primary btn-lg ripple-btn hero-btn-primary" aria-label="Download resume">
+              <i class="bi bi-download me-2"></i>Download Resume
+            </a>
+            <a href="#projects" class="btn btn-outline-primary btn-lg ripple-btn" aria-label="View projects">
+              <i class="bi bi-grid-3x3-gap me-2"></i>View Projects
+            </a>
+            <a href="#contact" class="btn btn-glass btn-lg ripple-btn" aria-label="Hire me">
+              <i class="bi bi-person-check me-2"></i>Hire Me
+            </a>
+          </div>
+
+          <!-- Social Links -->
+          <div class="hero-socials mt-4 d-flex gap-3">
+            <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub profile">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:adhilstar303@gmail.com" class="social-link" aria-label="Send email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="tel:+918137804978" class="social-link" aria-label="Call phone">
+              <i class="fas fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="col-lg-5 hero-image-col text-center mt-5 mt-lg-0" data-aos="fade-left" data-aos-duration="900">
+          <div class="hero-image-wrapper">
+            <div class="profile-ring-outer"></div>
+            <div class="profile-ring-inner"></div>
+            <div class="profile-image-container">
+              <img src="assets/profile.jpg" alt="Muhammed Adhil - CS Engineering Student" 
+                   class="profile-image" loading="lazy" width="320" height="320" />
+            </div>
+            <!-- Floating badges around image -->
+            <div class="float-badge fb-top-right" aria-label="AI Enthusiast badge">
+              <i class="fas fa-brain me-1"></i> AI Enthusiast
+            </div>
+            <div class="float-badge fb-bottom-left" aria-label="ML Developer badge">
+              <i class="fas fa-robot me-1"></i> ML Developer
+            </div>
+            <div class="float-badge fb-bottom-right" aria-label="B.Tech CSE badge">
+              <i class="bi bi-mortarboard me-1"></i> B.Tech CSE
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Scroll Down Indicator -->
+    <div class="scroll-down-indicator" aria-label="Scroll down">
+      <a href="#about" aria-label="Scroll to about section">
+        <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+        <span>Scroll Down</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section id="about" class="section-padding" aria-label="About Me">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">Get To Know Me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row align-items-center g-5">
+        <!-- About Image + Decorations -->
+        <div class="col-lg-5" data-aos="fade-right" data-aos-duration="800">
+          <div class="about-image-wrap">
+            <div class="about-img-overlay"></div>
+            <img src="assets/profile.jpg" alt="Muhammed Adhil studying and working on AI projects" 
+                 class="about-image" loading="lazy" />
+            <div class="about-exp-badge">
+              <span class="exp-number">2022</span>
+              <span class="exp-label">Started Journey</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Content -->
+        <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800">
+          <div class="about-content">
+            <h3 class="about-heading">A Passionate <span class="gradient-text">CS Student</span> Building Intelligent Solutions</h3>
+            <p class="about-text">
+              Hi there! I'm <strong>Muhammed Adhil</strong>, a dedicated Computer Science Engineering student 
+              at <strong>SCMS School of Engineering and Technology</strong>, currently in my third year of 
+              B.Tech (2022–2026). I hail from <strong>Alappuzha, Kerala, India</strong>.
+            </p>
+            <p class="about-text">
+              My passion lies at the intersection of <strong>Artificial Intelligence</strong> and 
+              <strong>Machine Learning</strong>, where I love building systems that can think, learn, 
+              and make intelligent decisions. I'm deeply fascinated by how data can be transformed 
+              into meaningful insights and how technology can solve real-world problems.
+            </p>
+            <p class="about-text">
+              Beyond AI/ML, I enjoy full-stack web development, competitive programming, and constantly 
+              exploring emerging technologies. I believe in continuous learning and pushing the 
+              boundaries of what's possible through code.
+            </p>
+
+            <!-- Passion Tags -->
+            <div class="passion-tags mb-4">
+              <span class="passion-tag"><i class="fas fa-brain me-1"></i>Artificial Intelligence</span>
+              <span class="passion-tag"><i class="fas fa-chart-line me-1"></i>Machine Learning</span>
+              <span class="passion-tag"><i class="fas fa-code me-1"></i>Software Development</span>
+              <span class="passion-tag"><i class="fas fa-puzzle-piece me-1"></i>Problem Solving</span>
+              <span class="passion-tag"><i class="fas fa-graduation-cap me-1"></i>Emerging Tech</span>
+            </div>
+
+            <!-- Info Grid -->
+            <div class="about-info-grid mb-4">
+              <div class="info-item">
+                <i class="bi bi-person-badge"></i>
+                <div>
+                  <span class="info-label">Name</span>
+                  <span class="info-value">Muhammed Adhil</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="bi bi-geo-alt"></i>
+                <div>
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Alappuzha, Kerala, India</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="bi bi-envelope"></i>
+                <div>
+                  <span class="info-label">Email</span>
+                  <span class="info-value">adhilstar303@gmail.com</span>
+                </div>
+              </div>
+              <div class="info-item">
+                <i class="bi bi-mortarboard"></i>
+                <div>
+                  <span class="info-label">Degree</span>
+                  <span class="info-value">B.Tech – CSE (2022–2026)</span>
+                </div>
+              </div>
+            </div>
+
+            <a href="assets/resume.pdf" download class="btn btn-primary ripple-btn">
+              <i class="bi bi-download me-2"></i>Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-row mt-5 pt-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="row g-4 justify-content-center">
+          <div class="col-6 col-md-4">
+            <div class="stat-card glass-card text-center">
+              <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+              <div class="stat-number" data-count="3">0</div>
+              <div class="stat-label">Academic Projects</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="stat-card glass-card text-center">
+              <div class="stat-icon"><i class="fas fa-code"></i></div>
+              <div class="stat-number" data-count="5">0</div>
+              <div class="stat-label">Programming Languages</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div class="stat-card glass-card text-center">
+              <div class="stat-icon"><i class="fas fa-brain"></i></div>
+              <div class="stat-number" data-count="3">0</div>
+              <div class="stat-label">AI Focused Projects</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION SECTION
+  ============================================================ -->
+  <section id="education" class="section-padding alt-section" aria-label="Education">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">My Academic Journey</span>
+        <h2 class="section-title">Edu<span class="gradient-text">cation</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline" role="list">
+
+            <!-- Education Item 1: B.Tech -->
+            <div class="timeline-item" data-aos="fade-up" data-aos-delay="100" role="listitem">
+              <div class="timeline-marker">
+                <div class="timeline-dot">
+                  <i class="fas fa-university"></i>
+                </div>
+                <div class="timeline-line"></div>
+              </div>
+              <div class="timeline-content glass-card">
+                <div class="timeline-header">
+                  <div class="timeline-badge-date">2022 – 2026</div>
+                  <div class="timeline-status active-badge">In Progress</div>
+                </div>
+                <h3 class="timeline-title">Bachelor of Technology (B.Tech)</h3>
+                <h4 class="timeline-subtitle">Computer Science and Engineering</h4>
+                <p class="timeline-institution">
+                  <i class="bi bi-building me-2"></i>
+                  SCMS School of Engineering and Technology
+                </p>
+                <p class="timeline-location">
+                  <i class="bi bi-geo-alt me-2"></i>
+                  Kerala, India
+                </p>
+                <div class="timeline-tags mt-3">
+                  <span class="edu-tag"><i class="fas fa-brain me-1"></i>Artificial Intelligence</span>
+                  <span class="edu-tag"><i class="fas fa-chart-line me-1"></i>Machine Learning</span>
+                  <span class="edu-tag"><i class="fas fa-code me-1"></i>Software Development</span>
+                  <span class="edu-tag"><i class="fas fa-database me-1"></i>Data Structures</span>
+                  <span class="edu-tag"><i class="fas fa-network-wired me-1"></i>Computer Networks</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION
+  ============================================================ -->
+  <section id="skills" class="section-padding" aria-label="Skills">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <!-- Skill Category Tabs -->
+      <div class="skill-tabs mb-5 d-flex justify-content-center flex-wrap gap-2" data-aos="fade-up" data-aos-delay="100" role="tablist">
+        <button class="skill-tab-btn active" data-category="all" role="tab" aria-selected="true" aria-label="Show all skills">All Skills</button>
+        <button class="skill-tab-btn" data-category="programming" role="tab" aria-selected="false" aria-label="Show programming skills">Programming</button>
+        <button class="skill-tab-btn" data-category="web" role="tab" aria-selected="false" aria-label="Show web skills">Web Tech</button>
+        <button class="skill-tab-btn" data-category="ai" role="tab" aria-selected="false" aria-label="Show AI/ML skills">AI & ML</button>
+        <button class="skill-tab-btn" data-category="tools" role="tab" aria-selected="false" aria-label="Show tools">Tools</button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="skills-grid row g-4" id="skills-grid">
+
+        <!-- Programming -->
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="programming" data-aos="zoom-in" data-aos-delay="50">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #A8B9CC;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C Programming" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">C</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="80" style="--bar-color: #A8B9CC;" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="C programming skill level 80%"></div>
+            </div>
+            <div class="skill-percent">80%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="programming" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #00599C;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ Programming" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">C++</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="75" style="--bar-color: #00599C;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="C++ skill level 75%"></div>
+            </div>
+            <div class="skill-percent">75%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="programming" data-aos="zoom-in" data-aos-delay="150">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #3776AB;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">Python</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="88" style="--bar-color: #3776AB;" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100" aria-label="Python skill level 88%"></div>
+            </div>
+            <div class="skill-percent">88%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="programming" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #007396;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">Java</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="70" style="--bar-color: #007396;" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Java skill level 70%"></div>
+            </div>
+            <div class="skill-percent">70%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="programming" data-aos="zoom-in" data-aos-delay="250">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #F7DF1E;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="72" style="--bar-color: #F7DF1E;" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript skill level 72%"></div>
+            </div>
+            <div class="skill-percent">72%</div>
+          </div>
+        </div>
+
+        <!-- Web Technologies -->
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="web" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #E34F26;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">HTML5</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="85" style="--bar-color: #E34F26;" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 skill level 85%"></div>
+            </div>
+            <div class="skill-percent">85%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="web" data-aos="zoom-in" data-aos-delay="150">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #1572B6;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">CSS3</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="82" style="--bar-color: #1572B6;" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100" aria-label="CSS3 skill level 82%"></div>
+            </div>
+            <div class="skill-percent">82%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="web" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #7952B3;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">Bootstrap</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="80" style="--bar-color: #7952B3;" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Bootstrap skill level 80%"></div>
+            </div>
+            <div class="skill-percent">80%</div>
+          </div>
+        </div>
+
+        <!-- AI & ML -->
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="ai" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #FF6F00;">
+              <i class="fas fa-chart-line skill-fa-icon" style="color: #FF6F00;"></i>
+            </div>
+            <div class="skill-name">Machine Learning</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="78" style="--bar-color: #FF6F00;" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100" aria-label="Machine Learning skill level 78%"></div>
+            </div>
+            <div class="skill-percent">78%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="ai" data-aos="zoom-in" data-aos-delay="150">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #7C4DFF;">
+              <i class="fas fa-brain skill-fa-icon" style="color: #7C4DFF;"></i>
+            </div>
+            <div class="skill-name">Artificial Intelligence</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="75" style="--bar-color: #7C4DFF;" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Artificial Intelligence skill level 75%"></div>
+            </div>
+            <div class="skill-percent">75%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="ai" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #4F8CFF;">
+              <i class="fas fa-database skill-fa-icon" style="color: #4F8CFF;"></i>
+            </div>
+            <div class="skill-name">Data Analysis</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="70" style="--bar-color: #4F8CFF;" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="Data Analysis skill level 70%"></div>
+            </div>
+            <div class="skill-percent">70%</div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="tools" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #F05032;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">Git</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="80" style="--bar-color: #F05032;" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Git skill level 80%"></div>
+            </div>
+            <div class="skill-percent">80%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="tools" data-aos="zoom-in" data-aos-delay="150">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #fff;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="skill-devicon" loading="lazy" style="filter: invert(1) brightness(10);" />
+            </div>
+            <div class="skill-name">GitHub</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="83" style="--bar-color: #6e5494;" role="progressbar" aria-valuenow="83" aria-valuemin="0" aria-valuemax="100" aria-label="GitHub skill level 83%"></div>
+            </div>
+            <div class="skill-percent">83%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="tools" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #007ACC;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">VS Code</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="90" style="--bar-color: #007ACC;" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="VS Code skill level 90%"></div>
+            </div>
+            <div class="skill-percent">90%</div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-3 skill-item" data-category="tools" data-aos="zoom-in" data-aos-delay="250">
+          <div class="skill-card glass-card text-center">
+            <div class="skill-icon-wrap" style="--skill-color: #F37626;">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter Notebook" class="skill-devicon" loading="lazy" />
+            </div>
+            <div class="skill-name">Jupyter Notebook</div>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-width="85" style="--bar-color: #F37626;" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Jupyter Notebook skill level 85%"></div>
+            </div>
+            <div class="skill-percent">85%</div>
+          </div>
+        </div>
+
+      </div><!-- /.skills-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS SECTION
+  ============================================================ -->
+  <section id="projects" class="section-padding alt-section" aria-label="Projects">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-description">A showcase of my research and development work in AI, ML, and Software Engineering.</p>
+      </div>
+
+      <!-- Project Filter Buttons -->
+      <div class="project-filters mb-5 d-flex justify-content-center flex-wrap gap-2" data-aos="fade-up" data-aos-delay="100" role="group" aria-label="Filter projects by category">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+        <button class="filter-btn" data-filter="ml" aria-pressed="false">Machine Learning</button>
+        <button class="filter-btn" data-filter="ai" aria-pressed="false">Artificial Intelligence</button>
+        <button class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="row g-4 projects-grid" id="projects-grid">
+
+        <!-- Project 1: Federated Learning -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="ml python" data-aos="fade-up" data-aos-delay="100">
+          <article class="project-card glass-card h-100" aria-label="Federated Learning project">
+            <div class="project-img-wrap">
+              <img src="assets/project1.jpg" alt="Federated Learning - Decentralized Machine Learning Project" 
+                   class="project-img" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-overlay-content">
+                  <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                     class="btn btn-light btn-sm me-2" aria-label="View Federated Learning project on GitHub">
+                    <i class="fab fa-github me-1"></i> GitHub
+                  </a>
+                  <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Federated Learning project">
+                    <i class="fas fa-external-link-alt me-1"></i> Demo
+                  </a>
+                </div>
+              </div>
+              <div class="project-badge">ML Research</div>
+            </div>
+            <div class="project-body">
+              <div class="project-number">01</div>
+              <h3 class="project-title">Federated Learning</h3>
+              <p class="project-description">
+                A research-oriented project focusing on decentralized machine learning where multiple 
+                clients collaboratively train a global model while preserving data privacy. Implements 
+                the core FL protocol with aggregation strategies.
+              </p>
+              <div class="project-tech-badges">
+                <span class="tech-badge"><i class="fas fa-chart-line me-1"></i>Machine Learning</span>
+                <span class="tech-badge"><i class="fab fa-python me-1"></i>Python</span>
+                <span class="tech-badge"><i class="fas fa-network-wired me-1"></i>Federated Learning</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                 class="btn btn-outline-primary btn-sm ripple-btn" aria-label="View source code on GitHub">
+                <i class="fab fa-github me-2"></i>View Code
+              </a>
+              <a href="#" class="btn btn-primary btn-sm ripple-btn" aria-label="View live demo">
+                <i class="fas fa-external-link-alt me-2"></i>Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 2: Healthcare Screening -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="ml python ai" data-aos="fade-up" data-aos-delay="200">
+          <article class="project-card glass-card h-100" aria-label="Healthcare Screening System project">
+            <div class="project-img-wrap">
+              <img src="assets/project2.jpg" alt="Healthcare Screening System - AI Disease Prediction" 
+                   class="project-img" loading="lazy" />
+              <div class="project-overlay">
+                <div class="project-overlay-content">
+                  <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                     class="btn btn-light btn-sm me-2" aria-label="View Healthcare project on GitHub">
+                    <i class="fab fa-github me-1"></i> GitHub
+                  </a>
+                  <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Healthcare project">
+                    <i class="fas fa-external-link-alt me-1"></i> Demo
+                  </a>
+                </div>
+              </div>
+              <div class="project-badge">Healthcare AI</div>
+            </div>
+            <div class="project-body">
+              <div class="project-number">02</div>
+              <h3 class="project-title">Healthcare Screening System</h3>
+              <p class="project-description">
+                An intelligent healthcare screening system that predicts diseases using user-provided 
+                health information and machine learning models. Provides an accessible interface for 
+                early disease detection and health monitoring.
+              </p>
+              <div class="project-tech-badges">
+                <span class="tech-badge"><i class="fab fa-python me-1"></i>Python</span>
+                <span class="tech-badge"><i class="fas fa-chart-line me-1"></i>Machine Learning</span>
+                <span class="tech-badge"><i class="fas fa-heartbeat me-1"></i>Healthcare AI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                 class="btn btn-outline-primary btn-sm ripple-btn" aria-label="View source code on GitHub">
+                <i class="fab fa-github me-2"></i>View Code
+              </a>
+              <a href="#" class="btn btn-primary btn-sm ripple-btn" aria-label="View live demo">
+                <i class="fas fa-external-link-alt me-2"></i>Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Project 3: AI Dyslexia Detection -->
+        <div class="col-md-6 col-lg-4 project-item" data-category="ai ml python" data-aos="fade-up" data-aos-delay="300">
+          <article class="project-card glass-card h-100" aria-label="AI Dyslexia Detection project">
+            <div class="project-img-wrap">
+              <!-- Placeholder for project3.jpg using a generated gradient fallback -->
+              <div class="project-img-placeholder" style="background: linear-gradient(135deg, #7C4DFF 0%, #4F8CFF 100%);">
+                <i class="fas fa-brain project-placeholder-icon"></i>
+                <span>AI Dyslexia Detection</span>
+              </div>
+              <div class="project-overlay">
+                <div class="project-overlay-content">
+                  <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                     class="btn btn-light btn-sm me-2" aria-label="View Dyslexia Detection project on GitHub">
+                    <i class="fab fa-github me-1"></i> GitHub
+                  </a>
+                  <a href="#" class="btn btn-primary btn-sm" aria-label="View live demo of Dyslexia project">
+                    <i class="fas fa-external-link-alt me-1"></i> Demo
+                  </a>
+                </div>
+              </div>
+              <div class="project-badge">AI EdTech</div>
+            </div>
+            <div class="project-body">
+              <div class="project-number">03</div>
+              <h3 class="project-title">AI-Powered Dyslexia Detection & Support System</h3>
+              <p class="project-description">
+                An AI-driven system that detects dyslexia and provides intelligent support tools to 
+                assist students with learning difficulties. Uses advanced ML models to analyze patterns 
+                and provide personalized learning recommendations.
+              </p>
+              <div class="project-tech-badges">
+                <span class="tech-badge"><i class="fas fa-brain me-1"></i>Artificial Intelligence</span>
+                <span class="tech-badge"><i class="fas fa-chart-line me-1"></i>Machine Learning</span>
+                <span class="tech-badge"><i class="fab fa-python me-1"></i>Python</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                 class="btn btn-outline-primary btn-sm ripple-btn" aria-label="View source code on GitHub">
+                <i class="fab fa-github me-2"></i>View Code
+              </a>
+              <a href="#" class="btn btn-primary btn-sm ripple-btn" aria-label="View live demo">
+                <i class="fas fa-external-link-alt me-2"></i>Live Demo
+              </a>
+            </div>
+          </article>
+        </div>
+
+      </div><!-- /.projects-grid -->
+
+      <!-- More Projects CTA -->
+      <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+        <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+           class="btn btn-outline-primary btn-lg ripple-btn" aria-label="View all projects on GitHub">
+          <i class="fab fa-github me-2"></i>View All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE SECTION
+  ============================================================ -->
+  <section id="experience" class="section-padding" aria-label="Experience">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">Professional Journey</span>
+        <h2 class="section-title">Experi<span class="gradient-text">ence</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <!-- Seeking Opportunities Card -->
+          <div class="experience-card glass-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="exp-icon-wrap">
+              <div class="exp-big-icon">
+                <i class="fas fa-rocket"></i>
+              </div>
+              <div class="exp-pulse-ring"></div>
+            </div>
+            <h3 class="exp-title">Open to Opportunities!</h3>
+            <p class="exp-description">
+              I'm actively seeking <strong>Internship</strong> and <strong>Software Development</strong> 
+              opportunities where I can contribute my skills in AI, Machine Learning, and software 
+              development while continuing to grow as an engineer.
+            </p>
+            <div class="exp-tags d-flex flex-wrap gap-2 my-4">
+              <span class="exp-tag"><i class="fas fa-brain me-2"></i>AI/ML Internship</span>
+              <span class="exp-tag"><i class="fas fa-code me-2"></i>Software Development</span>
+              <span class="exp-tag"><i class="fab fa-python me-2"></i>Python Development</span>
+              <span class="exp-tag"><i class="fas fa-chart-line me-2"></i>Data Science</span>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-lg ripple-btn">
+              <i class="bi bi-send me-2"></i>Get In Touch
+            </a>
+          </div>
+
+          <!-- What I Bring Card -->
+          <div class="row g-4 mt-2">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+              <div class="bring-card glass-card text-center h-100">
+                <i class="fas fa-brain bring-icon"></i>
+                <h4 class="bring-title">AI Expertise</h4>
+                <p class="bring-text">Hands-on ML project experience with Python, scikit-learn, and research papers.</p>
+              </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="bring-card glass-card text-center h-100">
+                <i class="fas fa-lightbulb bring-icon"></i>
+                <h4 class="bring-title">Problem Solver</h4>
+                <p class="bring-text">Strong algorithmic thinking and ability to break complex problems into solutions.</p>
+              </div>
+            </div>
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="250">
+              <div class="bring-card glass-card text-center h-100">
+                <i class="fas fa-users bring-icon"></i>
+                <h4 class="bring-title">Team Player</h4>
+                <p class="bring-text">Collaborative mindset with experience in academic group projects and open source.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section id="contact" class="section-padding alt-section" aria-label="Contact">
+    <div class="container">
+      <div class="section-header text-center mb-5" data-aos="fade-up">
+        <span class="section-tag">Let's Work Together</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <div class="section-divider"></div>
+        <p class="section-description">Have a project in mind or want to discuss opportunities? I'd love to hear from you!</p>
+      </div>
+
+      <div class="row g-5">
+        <!-- Contact Info Cards -->
+        <div class="col-lg-5" data-aos="fade-right" data-aos-duration="800">
+          <div class="contact-info-col">
+            <h3 class="contact-heading mb-4">Let's connect and <span class="gradient-text">build something amazing</span> together.</h3>
+            <p class="contact-subtext mb-5">
+              Whether you're looking for an intern, collaborator, or just want to have a tech conversation — 
+              my inbox is always open!
+            </p>
+
+            <!-- Contact Cards -->
+            <div class="contact-cards-list d-flex flex-column gap-3">
+              <a href="mailto:adhilstar303@gmail.com" class="contact-info-card glass-card d-flex align-items-center gap-3" aria-label="Send email to Muhammed Adhil">
+                <div class="ci-icon-wrap" style="--ci-color: #4F8CFF;">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <div class="ci-label">Email</div>
+                  <div class="ci-value">adhilstar303@gmail.com</div>
+                </div>
+              </a>
+
+              <a href="tel:+918137804978" class="contact-info-card glass-card d-flex align-items-center gap-3" aria-label="Call Muhammed Adhil">
+                <div class="ci-icon-wrap" style="--ci-color: #7C4DFF;">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <div>
+                  <div class="ci-label">Phone</div>
+                  <div class="ci-value">+91 8137804978</div>
+                </div>
+              </a>
+
+              <div class="contact-info-card glass-card d-flex align-items-center gap-3" aria-label="Location: Alappuzha, Kerala">
+                <div class="ci-icon-wrap" style="--ci-color: #FF6F00;">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <div class="ci-label">Location</div>
+                  <div class="ci-value">Alappuzha, Kerala, India</div>
+                </div>
+              </div>
+
+              <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" class="contact-info-card glass-card d-flex align-items-center gap-3" aria-label="View GitHub profile">
+                <div class="ci-icon-wrap" style="--ci-color: #6e5494;">
+                  <i class="fab fa-github"></i>
+                </div>
+                <div>
+                  <div class="ci-label">GitHub</div>
+                  <div class="ci-value">github.com/Adh-il7</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800">
+          <div class="contact-form-card glass-card">
+            <h3 class="form-heading mb-4"><i class="fas fa-paper-plane me-2"></i>Send a Message</h3>
+            <form id="contactForm" novalidate aria-label="Contact form">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control custom-input" id="contactName" 
+                           name="name" placeholder="Your Name" required
+                           aria-label="Your full name" aria-required="true" />
+                    <label for="contactName"><i class="bi bi-person me-2"></i>Your Name</label>
+                    <div class="invalid-feedback">Please enter your name.</div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="email" class="form-control custom-input" id="contactEmail" 
+                           name="email" placeholder="Your Email" required
+                           aria-label="Your email address" aria-required="true" />
+                    <label for="contactEmail"><i class="bi bi-envelope me-2"></i>Your Email</label>
+                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <input type="text" class="form-control custom-input" id="contactSubject" 
+                           name="subject" placeholder="Subject" required
+                           aria-label="Message subject" aria-required="true" />
+                    <label for="contactSubject"><i class="bi bi-tag me-2"></i>Subject</label>
+                    <div class="invalid-feedback">Please enter a subject.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <div class="form-floating">
+                    <textarea class="form-control custom-input" id="contactMessage" 
+                              name="message" placeholder="Your Message" 
+                              style="height: 150px;" required
+                              aria-label="Your message" aria-required="true"></textarea>
+                    <label for="contactMessage"><i class="bi bi-chat-text me-2"></i>Your Message</label>
+                    <div class="invalid-feedback">Please enter your message.</div>
+                  </div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" id="submitBtn" class="btn btn-primary w-100 btn-lg ripple-btn" aria-label="Send message">
+                    <span class="submit-text"><i class="bi bi-send me-2"></i>Send Message</span>
+                    <span class="submit-loading d-none">
+                      <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                      Sending...
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Success Message -->
+            <div id="formSuccess" class="form-success-msg d-none" role="alert" aria-live="polite">
+              <i class="fas fa-check-circle me-2"></i>
+              Message sent successfully! I'll get back to you soon.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer" role="contentinfo" aria-label="Footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4 text-center text-lg-start">
+            <div class="footer-brand">
+              <div class="footer-logo">MA</div>
+              <div>
+                <h3 class="footer-name">Muhammed Adhil</h3>
+                <p class="footer-tagline">Computer Science Engineering Student</p>
+              </div>
+            </div>
+            <p class="footer-bio mt-3">
+              Passionate about AI, Machine Learning & Software Development. 
+              Building intelligent solutions one line of code at a time.
+            </p>
+          </div>
+
+          <div class="col-lg-4 text-center">
+            <div class="footer-links-col">
+              <h4 class="footer-col-title">Quick Links</h4>
+              <ul class="footer-nav-list">
+                <li><a href="#hero" aria-label="Go to hero section">Home</a></li>
+                <li><a href="#about" aria-label="Go to about section">About</a></li>
+                <li><a href="#skills" aria-label="Go to skills section">Skills</a></li>
+                <li><a href="#projects" aria-label="Go to projects section">Projects</a></li>
+                <li><a href="#contact" aria-label="Go to contact section">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-4 text-center text-lg-end">
+            <div class="footer-contact-col">
+              <h4 class="footer-col-title">Connect With Me</h4>
+              <div class="footer-socials d-flex justify-content-center justify-content-lg-end gap-3 mb-3">
+                <a href="https://github.com/Adh-il7" target="_blank" rel="noopener noreferrer" 
+                   class="footer-social-link" aria-label="GitHub profile">
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:adhilstar303@gmail.com" class="footer-social-link" aria-label="Send email">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a href="tel:+918137804978" class="footer-social-link" aria-label="Call phone">
+                  <i class="fas fa-phone"></i>
+                </a>
+              </div>
+              <p class="footer-contact-email">adhilstar303@gmail.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+        <p class="footer-copyright">
+          &copy; <span id="current-year"></span> <strong>Muhammed Adhil</strong>. All Rights Reserved.
+        </p>
+        <p class="footer-made-with">
+          Made with <i class="fas fa-heart text-danger mx-1"></i> & <i class="fas fa-code text-primary mx-1"></i> in Kerala, India
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       BACK TO TOP BUTTON
+  ============================================================ -->
+  <button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================================
+       SCRIPTS
+  ============================================================ -->
+  <!-- Bootstrap 5 JS Bundle (with Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS (Animate On Scroll) -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Typed.js -->
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <!-- tsParticles -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+</body>
+</html>
